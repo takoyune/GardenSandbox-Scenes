@@ -4,8 +4,8 @@
 
 Repositori komunitas file script episode (`.bin`) untuk **[GardenSandbox](https://github.com/takoyune/GardenSandbox)**.
 
-- **Scene tersedia:** `1,035` file `.bin` di folder `scenes/` (dari total `1,275`)
-- **Scene yang masih kurang:** Lihat [MISSING_SCENES.md](MISSING_SCENES.md) (`240` scene Memory / Special Memory tersisa)
+- **Scene tersedia:** `1,069` file `.bin` di folder `scenes/` (dari total `1,275`)
+- **Scene yang masih kurang:** Lihat [MISSING_SCENES.md](MISSING_SCENES.md) (`206` scene Memory / Special Memory tersisa)
 
 ## Tempat File Ini Disimpan (Pemain)
 - **Otomatis:** Kamu **tidak** perlu mengunduh repo ini secara manual. `GardenSandbox` otomatis mengunduh `{sceneId}.bin` yang kurang saat kamu membuka episode di game dan menyimpannya ke `<GameFolder>\cache\episode_scenes\`.
