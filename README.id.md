@@ -17,7 +17,9 @@ Repositori komunitas file script episode (`.bin`) untuk **[GardenSandbox](https:
 1. Pastikan kamu sudah menjalankan `Play_GardenSandbox.bat` minimal sekali (supaya `cache\device_id.txt` tersimpan).
 2. Jalankan **`Sync_Account_Scenes.bat`** di folder game lalu ketik **`y`** saat diminta izin membaca token sesi EROLABS lokal dari Windows Registry (hanya dipakai di PC kamu sendiri — tidak disimpan, dicatat, atau dikirim ke mana-mana).
 3. Tool ini akan mengunduh semua `.bin` yang sudah terbuka di akunmu dan otomatis menyalin file yang belum ada di repo ini ke **`<GameFolder>\scenes_to_upload\`**.
-4. Fork repositori ini, salin file `.bin` dari `scenes_to_upload\` ke folder `scenes/`, lalu buat **Pull Request** (atau bagikan file-nya).
+4. **Upload file `.bin` kamu** dengan salah satu cara berikut:
+   - **Cara mudah (Tanpa GitHub PR):** Drag & drop file `.bin` dari `scenes_to_upload\` langsung ke **[folder Google Drive `scenes_to_upload`](https://drive.google.com/drive/folders/1AEh9rRtPsrD0MssdU6uVfRya6K45nFRO)**.
+   - **GitHub Pull Request:** Fork repositori ini, salin file `.bin` dari `scenes_to_upload\` ke folder `scenes/`, lalu buat **Pull Request**.
 
 ### Cara 2: Dari Cache BestHTTP In-Game
 Folder BestHTTP milik game resmi (`%USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\`) menyimpan file hash `content.cache`, **bukan** file `.bin`:

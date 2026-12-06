@@ -17,7 +17,9 @@ Community episode script (`.bin`) repository for **[GardenSandbox](https://githu
 1. Make sure you have run `Play_GardenSandbox.bat` at least once (so `cache\device_id.txt` is saved).
 2. Run **`Sync_Account_Scenes.bat`** in your game folder and type **`y`** when asked for permission to read your local EROLABS session token from Windows Registry (used only on your PC — never saved, logged, or uploaded).
 3. It downloads any unlocked `.bin` scenes from your account and automatically copies scenes missing from this repo into **`<GameFolder>\scenes_to_upload\`**.
-4. Fork this repository, copy the `.bin` files from `scenes_to_upload\` into `scenes/`, and open a **Pull Request** (or share them).
+4. **Upload your `.bin` files** using either way:
+   - **Easy way (No GitHub PR needed):** Drag & drop the `.bin` files from `scenes_to_upload\` directly into the shared **[Google Drive `scenes_to_upload` folder](https://drive.google.com/drive/folders/1AEh9rRtPsrD0MssdU6uVfRya6K45nFRO)**.
+   - **GitHub Pull Request:** Fork this repository, copy the `.bin` files from `scenes_to_upload\` into `scenes/`, and open a **Pull Request**.
 
 ### Option 2: From BestHTTP In-Game Cache
 The official game's BestHTTP folder (`%USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\`) stores hashed `content.cache` files, **not** `.bin` filenames:
