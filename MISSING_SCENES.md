@@ -2,14 +2,14 @@
 
 - **Client / MasterData:** 1.0.76 (20261201)
 - **Cache Directory:** <GameFolder>\cache\episode_scenes\
-- **Missing Count:** 206 (of 1275 total in SceneMaster)
+- **Missing Count:** 204 (of 1275 total in SceneMaster)
 
 ## Where to Get & Place .bin Files
 - **From your real account:** Unlock the matching Memory (40*) or Special Memory (50*) on your real account, then re-run the scene cache downloader.
 - **From another player cache:** If someone has read the episode in-game, their downloaded .bin cache is in %USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\ (or cache\episode_scenes\ if they used PrivateServer).
 - **Where to put them:** Copy the exact {sceneId}.bin file into <GameFolder>\cache\episode_scenes\.
 
-## Prefix 40* — Memory Episodes (94 files)
+## Prefix 40* — Memory Episodes (92 files)
 
 | File | Episode ID | Memory / Group | Episode Title | Part | How to Get |
 |---|---:|---|---|---:|---|
@@ -91,8 +91,6 @@
 | 40009002.bin | 400090 | Julia Barnes [Freely Sparkling Joker Card] | First Stirrings of the Heart | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10078) |
 | 40009101.bin | 400091 | Chiyuru Tsukigase [Inquisitive Lore Flashing in the Sky] | A Glimpse of Tomorrow | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10079) |
 | 40009102.bin | 400091 | Chiyuru Tsukigase [Inquisitive Lore Flashing in the Sky] | A Glimpse of Tomorrow | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10079) |
-| 40009301.bin | 400093 | Rami Kuchiba [Indomitable Wings Soaring the Sky] | Good Luck Charm | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10081) |
-| 40009302.bin | 400093 | Rami Kuchiba [Indomitable Wings Soaring the Sky] | Good Luck Charm | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10081) |
 | 40009701.bin | 400097 | Kotoha [A New Tomorrow Ahead] | Thank You | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10085) |
 | 40009702.bin | 400097 | Kotoha [A New Tomorrow Ahead] | Thank You | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10085) |
 | 40009801.bin | 400098 |  | This Moment, Just the Three of Us | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin |
