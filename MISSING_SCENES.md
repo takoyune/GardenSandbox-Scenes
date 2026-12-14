@@ -2,14 +2,14 @@
 
 - **Client / MasterData:** 1.0.76 (20261201)
 - **Cache Directory:** <GameFolder>\cache\episode_scenes\
-- **Missing Count:** 196 (of 1283 total in SceneMaster)
+- **Missing Count:** 184 (of 1283 total in SceneMaster)
 
 ## Where to Get & Place .bin Files
 - **From your real account:** Unlock the matching Memory (40*) or Special Memory (50*) on your real account, then re-run the scene cache downloader.
 - **From another player cache:** If someone has read the episode in-game, their downloaded .bin cache is in %USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\ (or cache\episode_scenes\ if they used PrivateServer).
 - **Where to put them:** Copy the exact {sceneId}.bin file into <GameFolder>\cache\episode_scenes\.
 
-## Prefix 40* — Memory Episodes (76 files)
+## Prefix 40* — Memory Episodes (68 files)
 
 | File | Episode ID | Memory / Group | Episode Title | Part | How to Get |
 |---|---:|---|---|---:|---|
@@ -33,14 +33,10 @@
 | 40004102.bin | 400041 | Evi: Jiangshi Hacker | Unmoving Jiangshi | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10029) |
 | 40004301.bin | 400043 | Meiya: Fated Swordsmaiden | Memories We Seek | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10031) |
 | 40004302.bin | 400043 | Meiya: Fated Swordsmaiden | Memories We Seek | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10031) |
-| 40004401.bin | 400044 | Miki: Peerless Sharpshooter | Things We Can Do Together | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10032) |
-| 40004402.bin | 400044 | Miki: Peerless Sharpshooter | Things We Can Do Together | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10032) |
 | 40004701.bin | 400047 | Fee: Shy and Steamy | Special Feelings | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10035) |
 | 40004702.bin | 400047 | Fee: Shy and Steamy | Special Feelings | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10035) |
 | 40004801.bin | 400048 | Julia: Naughty in Yukata | No Pillow Fight Yet! | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10036) |
 | 40004802.bin | 400048 | Julia: Naughty in Yukata | No Pillow Fight Yet! | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10036) |
-| 40004901.bin | 400049 | Senka: Christmas Strategist | Sharing a Snow-Lit Night | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10037) |
-| 40004902.bin | 400049 | Senka: Christmas Strategist | Sharing a Snow-Lit Night | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10037) |
 | 40005301.bin | 400053 | Chiyuru: New Year's Maze Expert | New Year's Mochi Party! | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10041) |
 | 40005302.bin | 400053 | Chiyuru: New Year's Maze Expert | New Year's Mochi Party! | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10041) |
 | 40005601.bin | 400056 | Dorothea: Herald of a New Era | A Momentary Break | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10044) |
@@ -55,8 +51,6 @@
 | 40006002.bin | 400060 |  | Yakisoba Bread Rhapsody | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin |
 | 40006101.bin | 400061 | Meru: Blue Sky Spinner | Working Together | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10049) |
 | 40006102.bin | 400061 | Meru: Blue Sky Spinner | Working Together | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10049) |
-| 40006201.bin | 400062 | Shirona: Radiant Ray of Hope | I'm Okay Now | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10050) |
-| 40006202.bin | 400062 | Shirona: Radiant Ray of Hope | I'm Okay Now | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10050) |
 | 40006301.bin | 400063 | Kotoha: Rebel vs. the World | Clumsy Kindness | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10051) |
 | 40006302.bin | 400063 | Kotoha: Rebel vs. the World | Clumsy Kindness | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10051) |
 | 40006601.bin | 400066 | Carina: Gyaru Vice Chair | Vice Chair Unmasked? | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10054) |
@@ -85,8 +79,6 @@
 | 40009902.bin | 400099 |  | Payback for the Oblivious Guy | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin |
 | 40010001.bin | 400100 |  | A Quiet Night, Clinking Glasses | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin |
 | 40010002.bin | 400100 |  | A Quiet Night, Clinking Glasses | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin |
-| 40013001.bin | 400103 | Olga Volkova [Loving Mother of the Steamy Hot Springs] | You Look Prettier Than Usual | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10091) |
-| 40013002.bin | 400103 | Olga Volkova [Loving Mother of the Steamy Hot Springs] | You Look Prettier Than Usual | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10091) |
 | 40014001.bin | 400104 | Elena Pastelkova [Refreshed Hard Worker] | A Reward for a Hard Worker | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10092) |
 | 40014002.bin | 400104 | Elena Pastelkova [Refreshed Hard Worker] | A Reward for a Hard Worker | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10092) |
 
