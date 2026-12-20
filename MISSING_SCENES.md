@@ -2,14 +2,14 @@
 
 - **Client / MasterData:** 1.0.76 (20261201)
 - **Cache Directory:** <GameFolder>\cache\episode_scenes\
-- **Missing Count:** 184 (of 1283 total in SceneMaster)
+- **Missing Count:** 192 (of 1303 total in SceneMaster)
 
 ## Where to Get & Place .bin Files
 - **From your real account:** Unlock the matching Memory (40*) or Special Memory (50*) on your real account, then re-run the scene cache downloader.
 - **From another player cache:** If someone has read the episode in-game, their downloaded .bin cache is in %USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\ (or cache\episode_scenes\ if they used PrivateServer).
 - **Where to put them:** Copy the exact {sceneId}.bin file into <GameFolder>\cache\episode_scenes\.
 
-## Prefix 40* — Memory Episodes (68 files)
+## Prefix 40* — Memory Episodes (60 files)
 
 | File | Episode ID | Memory / Group | Episode Title | Part | How to Get |
 |---|---:|---|---|---:|---|
@@ -31,14 +31,8 @@
 | 40003902.bin | 400039 | Shinka: Sports Fest Supporter | Me, Now | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10027) |
 | 40004101.bin | 400041 | Evi: Jiangshi Hacker | Unmoving Jiangshi | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10029) |
 | 40004102.bin | 400041 | Evi: Jiangshi Hacker | Unmoving Jiangshi | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10029) |
-| 40004301.bin | 400043 | Meiya: Fated Swordsmaiden | Memories We Seek | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10031) |
-| 40004302.bin | 400043 | Meiya: Fated Swordsmaiden | Memories We Seek | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10031) |
 | 40004701.bin | 400047 | Fee: Shy and Steamy | Special Feelings | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10035) |
 | 40004702.bin | 400047 | Fee: Shy and Steamy | Special Feelings | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10035) |
-| 40004801.bin | 400048 | Julia: Naughty in Yukata | No Pillow Fight Yet! | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10036) |
-| 40004802.bin | 400048 | Julia: Naughty in Yukata | No Pillow Fight Yet! | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10036) |
-| 40005301.bin | 400053 | Chiyuru: New Year's Maze Expert | New Year's Mochi Party! | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10041) |
-| 40005302.bin | 400053 | Chiyuru: New Year's Maze Expert | New Year's Mochi Party! | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10041) |
 | 40005601.bin | 400056 | Dorothea: Herald of a New Era | A Momentary Break | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10044) |
 | 40005602.bin | 400056 | Dorothea: Herald of a New Era | A Momentary Break | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10044) |
 | 40005701.bin | 400057 | Lucie: Close Companion | Lucie's Landing | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10045) |
@@ -67,8 +61,6 @@
 | 40007902.bin | 400079 | Maia Yunagi [Slumbering Socialite] | Dancing Beside You | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10067) |
 | 40008501.bin | 400085 | Uruu Hase [Summer-Hued Shy Girl] | Even on a Day Full of Mishaps | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10073) |
 | 40008502.bin | 400085 | Uruu Hase [Summer-Hued Shy Girl] | Even on a Day Full of Mishaps | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10073) |
-| 40009001.bin | 400090 | Julia Barnes [Freely Sparkling Joker Card] | First Stirrings of the Heart | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10078) |
-| 40009002.bin | 400090 | Julia Barnes [Freely Sparkling Joker Card] | First Stirrings of the Heart | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10078) |
 | 40009101.bin | 400091 | Chiyuru Tsukigase [Inquisitive Lore Flashing in the Sky] | A Glimpse of Tomorrow | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10079) |
 | 40009102.bin | 400091 | Chiyuru Tsukigase [Inquisitive Lore Flashing in the Sky] | A Glimpse of Tomorrow | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10079) |
 | 40009701.bin | 400097 | Kotoha [A New Tomorrow Ahead] | Thank You | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10085) |
