@@ -2,14 +2,14 @@
 
 - **Client / MasterData:** 1.0.81 (1797481324_1797537599)
 - **Cache Directory:** <GameFolder>\cache\episode_scenes\\
-- **Missing Count:** 178 (of 1303 total in SceneMaster)
+- **Missing Count:** 176 (of 1303 total in SceneMaster)
 
 ## Where to Get & Place .bin Files
 - **From your real account:** Unlock the matching Memory (40*) or Special Memory (50*) on your real account, then run `Sync_Account_Scenes.bat`.
 - **From another player cache:** If someone has read the episode in-game, their downloaded .bin cache is in %USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\ (or cache\episode_scenes\ if they used PrivateServer).
 - **Where to put them:** Copy the exact {sceneId}.bin file into <GameFolder>\cache\episode_scenes\.
 
-## Prefix 40* — Memory Episodes (58 files)
+## Prefix 40* — Memory Episodes (56 files)
 
 | File | Episode ID | Memory / Group | Episode Title | Part | How to Get |
 |---|---:|---|---|---:|---|
@@ -65,8 +65,6 @@
 | 40010002.bin | 400100 |  |  | 2 (18+) | Obtain matching Memory on real account or copy .bin |
 | 40014001.bin | 400104 | Elena Pastelkova [Refreshed Hard Worker] | A Reward for a Hard Worker | 1 | Obtain matching Memory on real account (MemoryMasterId 10092) or copy .bin |
 | 40014002.bin | 400104 | Elena Pastelkova [Refreshed Hard Worker] | A Reward for a Hard Worker | 2 (18+) | Obtain matching Memory on real account (MemoryMasterId 10092) or copy .bin |
-| 40014201.bin | 400142 | Aya Monove "Warrior of the Frontier Military Realm" | Aya's Perfect Plan | 1 | Obtain matching Memory on real account (MemoryMasterId 10094) or copy .bin |
-| 40014202.bin | 400142 | Aya Monove "Warrior of the Frontier Military Realm" | Aya's Perfect Plan | 2 (18+) | Obtain matching Memory on real account (MemoryMasterId 10094) or copy .bin |
 | 40014301.bin | 400143 | Flute Melville [#Hype Christmas Santa Gyaru] | Unwind Your Heart | 1 | Obtain matching Memory on real account (MemoryMasterId 10095) or copy .bin |
 | 40014302.bin | 400143 | Flute Melville [#Hype Christmas Santa Gyaru] | Unwind Your Heart | 2 (18+) | Obtain matching Memory on real account (MemoryMasterId 10095) or copy .bin |
 | 40014401.bin | 400144 |  |  | 1 | Obtain matching Memory on real account or copy .bin |

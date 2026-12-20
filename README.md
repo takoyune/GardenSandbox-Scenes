@@ -4,8 +4,8 @@
 
 Community episode script (`.bin`) repository for **[GardenSandbox](https://github.com/takoyune/GardenSandbox)**.
 
-- **Available scenes:** `1,125` `.bin` files in `scenes/` (of `1,303` total)
-- **Missing scenes:** See [MISSING_SCENES.md](MISSING_SCENES.md) (`178` remaining Memory / Special Memory scenes)
+- **Available scenes:** `1,127` `.bin` files in `scenes/` (of `1,303` total)
+- **Missing scenes:** See [MISSING_SCENES.md](MISSING_SCENES.md) (`176` remaining Memory / Special Memory scenes)
 
 ## Where These Files Go (Players)
 - **Automatic:** You do **not** need to download this repo manually. `GardenSandbox` downloads missing `{sceneId}.bin` files automatically when you open an episode in-game and saves them into `<GameFolder>\cache\episode_scenes\`.
