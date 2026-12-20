@@ -2,14 +2,14 @@
 
 - **Client / MasterData:** 1.0.76 (20261201)
 - **Cache Directory:** <GameFolder>\cache\episode_scenes\
-- **Missing Count:** 192 (of 1303 total in SceneMaster)
+- **Missing Count:** 164 (of 1303 total in SceneMaster)
 
 ## Where to Get & Place .bin Files
 - **From your real account:** Unlock the matching Memory (40*) or Special Memory (50*) on your real account, then re-run the scene cache downloader.
 - **From another player cache:** If someone has read the episode in-game, their downloaded .bin cache is in %USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\ (or cache\episode_scenes\ if they used PrivateServer).
 - **Where to put them:** Copy the exact {sceneId}.bin file into <GameFolder>\cache\episode_scenes\.
 
-## Prefix 40* — Memory Episodes (60 files)
+## Prefix 40* — Memory Episodes (52 files)
 
 | File | Episode ID | Memory / Group | Episode Title | Part | How to Get |
 |---|---:|---|---|---:|---|
@@ -17,16 +17,10 @@
 | 40000602.bin | 400006 | Chiyuru: Maze Enthusiast | Unchanging | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10003) |
 | 40001201.bin | 400012 | Uruu: Timid Girl Seeking Praise | A Girl Who Wants to Be Praised | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10007) |
 | 40001202.bin | 400012 | Uruu: Timid Girl Seeking Praise | A Girl Who Wants to Be Praised | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10007) |
-| 40001301.bin | 400013 | Senka: Cutthroat Strategist | Planned Gratitude | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10008) |
-| 40001302.bin | 400013 | Senka: Cutthroat Strategist | Planned Gratitude | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10008) |
 | 40001801.bin | 400018 | Saya: Secretly Yearning Lady | Facing My True Self | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10013) |
 | 40001802.bin | 400018 | Saya: Secretly Yearning Lady | Facing My True Self | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10013) |
-| 40002101.bin | 400021 | Hiiro: Scarlet Lone Wolf | Beyond the Limit | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10016) |
-| 40002102.bin | 400021 | Hiiro: Scarlet Lone Wolf | Beyond the Limit | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10016) |
 | 40002401.bin | 400024 | Sienna: Former Diva | What I Really Want | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10019) |
 | 40002402.bin | 400024 | Sienna: Former Diva | What I Really Want | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10019) |
-| 40003601.bin | 400036 | Lilly: Hero of Justice | What Heroes Need! | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10024) |
-| 40003602.bin | 400036 | Lilly: Hero of Justice | What Heroes Need! | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10024) |
 | 40003901.bin | 400039 | Shinka: Sports Fest Supporter | Me, Now | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10027) |
 | 40003902.bin | 400039 | Shinka: Sports Fest Supporter | Me, Now | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10027) |
 | 40004101.bin | 400041 | Evi: Jiangshi Hacker | Unmoving Jiangshi | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10029) |
@@ -57,8 +51,6 @@
 | 40007602.bin | 400076 |  | Lady for a Day | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin |
 | 40007701.bin | 400077 |  | A Picture-Perfect Ending | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin |
 | 40007702.bin | 400077 |  | A Picture-Perfect Ending | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin |
-| 40007901.bin | 400079 | Maia Yunagi [Slumbering Socialite] | Dancing Beside You | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10067) |
-| 40007902.bin | 400079 | Maia Yunagi [Slumbering Socialite] | Dancing Beside You | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10067) |
 | 40008501.bin | 400085 | Uruu Hase [Summer-Hued Shy Girl] | Even on a Day Full of Mishaps | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10073) |
 | 40008502.bin | 400085 | Uruu Hase [Summer-Hued Shy Girl] | Even on a Day Full of Mishaps | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10073) |
 | 40009101.bin | 400091 | Chiyuru Tsukigase [Inquisitive Lore Flashing in the Sky] | A Glimpse of Tomorrow | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10079) |
@@ -74,7 +66,7 @@
 | 40014001.bin | 400104 | Elena Pastelkova [Refreshed Hard Worker] | A Reward for a Hard Worker | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10092) |
 | 40014002.bin | 400104 | Elena Pastelkova [Refreshed Hard Worker] | A Reward for a Hard Worker | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10092) |
 
-## Prefix 50* — Special Memory Episodes (特別メモリーエピソード) (116 files)
+## Prefix 50* — Special Memory Episodes (特別メモリーエピソード) (112 files)
 
 | File | Episode ID | Memory / Group | Episode Title | Part | How to Get |
 |---|---:|---|---|---:|---|
