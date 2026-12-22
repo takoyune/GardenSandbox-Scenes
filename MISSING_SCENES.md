@@ -1,13 +1,65 @@
-# Missing Episode Scene .bin Files (Not Downloaded)
+# Missing Episode Scene .bin Files
 
 - **Client / MasterData:** 1.0.81 (1797481324_1797537599)
 - **Cache Directory:** <GameFolder>\cache\episode_scenes\\
-- **Missing Count:** 176 (of 1303 total in SceneMaster)
+- **Missing Count:** 216 (of 1303 total in SceneMaster)
 
 ## Where to Get & Place .bin Files
-- **From your real account:** Unlock the matching Memory (40*) or Special Memory (50*) on your real account, then run `Sync_Account_Scenes.bat`.
-- **From another player cache:** If someone has read the episode in-game, their downloaded .bin cache is in %USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\ (or cache\episode_scenes\ if they used PrivateServer).
-- **Where to put them:** Copy the exact {sceneId}.bin file into <GameFolder>\cache\episode_scenes\.
+- **From your real account:** Unlock the matching episode/Memory on your real account, then run `Sync_Account_Scenes.bat`.
+- **From another player cache:** Read the episode in-game; BestHTTP saves it under %USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\.
+- **Where to put them:** Copy the exact {sceneId}.bin file into <GameFolder>\cache\episode_scenes\ (or upload to Google Drive / PR).
+
+## Prefix 10* — Main Story / Ch. 10 / Epilogue (22 files)
+
+| File | Episode ID | Memory / Group | Episode Title | Part | How to Get |
+|---|---:|---|---|---:|---|
+| 10280101.bin | 102801 | Sec. 1, Ep. 1 | Resurfacing Memories | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10280301.bin | 102803 | Sec. 1, Ep. 3 | Lockdown & Defense | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10280501.bin | 102805 | Sec. 1, Ep. 5 | Seizing a Free Future | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10280701.bin | 102807 | Sec. 1, Ep. 7 | Plan A | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10280801.bin | 102808 | Sec. 1, Ep. 8 | VS The Amatsu-Mikaboshi | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10280901.bin | 102809 | Sec. 1, Ep. 9 | VS The Amatsu-Mikaboshi | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10290101.bin | 102901 | Sec. 2, Ep. 1 | The Start of My Endless Regrets | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10290201.bin | 102902 | Sec. 2, Ep. 2 | Cosmic Neighbors | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10290301.bin | 102903 | Sec. 2, Ep. 3 | Secondhand Hatred | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10290501.bin | 102905 | Sec. 2, Ep. 5 | To Remain Human | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10300101.bin | 103001 | Sec. 3, Ep. 1 | What I Want to Protect | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10300201.bin | 103002 | Sec. 3, Ep. 2 | A 10,000-Year-Old Question | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10300301.bin | 103003 | Sec. 3, Ep. 3 | The Goddess's Paradox | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10300401.bin | 103004 | Sec. 3, Ep. 4 | Don't test humans | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10300501.bin | 103005 | Sec. 3, Ep. 5 | As Training Commander | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10310101.bin | 103101 | Part 1, Ep. 1 | After the Battle | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10310201.bin | 103102 | Part 1, Ep. 2 | School District Roundup | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10310301.bin | 103103 | Part 1, Ep. 3 | Rebuilding in Motion | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10310401.bin | 103104 | Part 1,Ep.  4 | A Will to Stay Right Here | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10320201.bin | 103202 | Part 2, Ep. 2 | Kotoha's Duty | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10320401.bin | 103204 | Part 2, Ep. 4 | Where These Feelings Settle | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+| 10320501.bin | 103205 | Part 2, Ep.  5 | A New Dawn Breaks | 1 | Unlock/read in official client or copy full .bin (previous copy was empty/stripped) |
+
+## Prefix 20* — Event Episodes (20 files)
+
+| File | Episode ID | Memory / Group | Episode Title | Part | How to Get |
+|---|---:|---|---|---:|---|
+| 20200101.bin | 202001 |  |  | 1 | Unlock/read in official client or copy full .bin |
+| 20200201.bin | 202002 |  |  | 1 | Unlock/read in official client or copy full .bin |
+| 20200501.bin | 202005 |  |  | 1 | Unlock/read in official client or copy full .bin |
+| 20200601.bin | 202006 |  |  | 1 | Unlock/read in official client or copy full .bin |
+| 20200701.bin | 202007 |  |  | 1 | Unlock/read in official client or copy full .bin |
+| 20200801.bin | 202008 |  |  | 1 | Unlock/read in official client or copy full .bin |
+| 20201001.bin | 202010 |  |  | 1 | Unlock/read in official client or copy full .bin |
+| 20201201.bin | 202012 |  |  | 1 | Unlock/read in official client or copy full .bin |
+| 20220101.bin | 202201 | Episode 1 | Inspection Mission | 1 | Unlock/read in official client or copy full .bin |
+| 20220201.bin | 202202 | Episode 2 | A Redovka Initiation? | 1 | Unlock/read in official client or copy full .bin |
+| 20220301.bin | 202203 | Episode 3 | Feelings Hidden in the Steam | 1 | Unlock/read in official client or copy full .bin |
+| 20220401.bin | 202204 | Episode 4 | Reconstruction Plan, Full Speed Ahead! | 1 | Unlock/read in official client or copy full .bin |
+| 20220501.bin | 202205 | Episode 1 | A Human Chair as a Reward | 1 | Unlock/read in official client or copy full .bin |
+| 20220601.bin | 202206 | Episode 2 | Hot Spring Scramble! | 1 | Unlock/read in official client or copy full .bin |
+| 20220701.bin | 202207 | Episode 3 | Echoes in the Mountains | 1 | Unlock/read in official client or copy full .bin |
+| 20220801.bin | 202208 | Episode 4 | A Shield for Nadja | 1 | Unlock/read in official client or copy full .bin |
+| 20230501.bin | 202305 |  |  | 1 | Unlock/read in official client or copy full .bin |
+| 20230601.bin | 202306 |  |  | 1 | Unlock/read in official client or copy full .bin |
+| 20230701.bin | 202307 |  |  | 1 | Unlock/read in official client or copy full .bin |
+| 20230801.bin | 202308 |  |  | 1 | Unlock/read in official client or copy full .bin |
 
 ## Prefix 40* — Memory Episodes (56 files)
 
@@ -191,11 +243,9 @@
 | 50006401.bin | 500064 | Operation: Xmas Solo Cheer Squad!☆彡 | Glistening Sweat on a Holy Night | 1 | Unlock matching Special Memory on real account or copy .bin |
 | 50006402.bin | 500064 | Operation: Xmas Solo Cheer Squad!☆彡 | Glistening Sweat on a Holy Night | 2 (18+) | Unlock matching Special Memory on real account or copy .bin |
 
-## Other Missing Scenes (4 files)
+## Prefix 61* — Character Episodes (2 files)
 
-| File | Episode ID | Group | Episode Title | Part |
-|---|---:|---|---|---:|
-| 20230501.bin | 202305 |  |  | 1 |
-| 20230601.bin | 202306 |  |  | 1 |
-| 20230701.bin | 202307 |  |  | 1 |
-| 20230801.bin | 202308 |  |  | 1 |
+| File | Episode ID | Memory / Group | Episode Title | Part | How to Get |
+|---|---:|---|---|---:|---|
+| 61077001.bin | 610404 | Evi Leenhardt: Ideal-Seeking Executive Member | What I Want to Ask Evi | 1 | Unlock/read character episode in official client or copy full .bin |
+| 61077004.bin | 610407 | Evi Leenhardt: Ideal-Seeking Executive Member | Lining the Field | 1 | Unlock/read character episode in official client or copy full .bin |
