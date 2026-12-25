@@ -1,10 +1,10 @@
-﻿# GardenSandbox-Scenes
+# GardenSandbox-Scenes
 
 **Language:** **English** | [Bahasa Indonesia](README.id.md)
 
 Community episode script (`.bin`) repository for **[GardenSandbox](https://github.com/takoyune/GardenSandbox)**.
 
-- **Available scenes:** `1,127` `.bin` files in `scenes/` (of `1,307` total)
+- **Available scenes:** `1,131` `.bin` files in `scenes/` (of `1,307` total)
 - **Missing scenes:** See [MISSING_SCENES.md](MISSING_SCENES.md) (`216` remaining Memory / Special Memory scenes)
 
 ## Where These Files Go (Players)

@@ -1,6 +1,6 @@
 # Missing Scenes
 
-Currently have **1127 / 1307** valid scenes (**180** missing).
+Currently have **1131 / 1307** valid scenes (**176** missing).
 
 ## Summary by Prefix
 
@@ -8,7 +8,7 @@ Currently have **1127 / 1307** valid scenes (**180** missing).
 |---|---|---:|
 | `20*` | Event Story | 8 |
 | `40*` | Character Story | 56 |
-| `50*` | Memory Story | 116 |
+| `50*` | Memory Story | 112 |
 
 ## `20*` — Event Story (8)
 
@@ -84,12 +84,10 @@ Currently have **1127 / 1307** valid scenes (**180** missing).
 | `40014401` | Carina Gentile [Downer Santa Gyaru] | Christmas Showdown? |
 | `40014402` | Carina Gentile [Downer Santa Gyaru] | Christmas Showdown? |
 
-## `50*` — Memory Story (116)
+## `50*` — Memory Story (112)
 
 | Scene ID | Episode | Title |
 |---|---|---|
-| `50000301` | Flawed Stars | Group Photo Memories |
-| `50000302` | Flawed Stars | Group Photo Memories |
 | `50000401` | New Light, Creeping Darkness | How to Stop the Drills |
 | `50000402` | New Light, Creeping Darkness | How to Stop the Drills |
 | `50000501` | Let's Go For It!! | Pre-Class A's Bond |
@@ -195,8 +193,6 @@ Currently have **1127 / 1307** valid scenes (**180** missing).
 | `50005602` | Mashup Wars!! ~Inter-Campus Ball Tournament~ | Magical Love Power! |
 | `50005701` | Mashup Wars!! ~Inter-Campus Ball Tournament~ | The Shape of Our Woven Bonds |
 | `50005702` | Mashup Wars!! ~Inter-Campus Ball Tournament~ | The Shape of Our Woven Bonds |
-| `50005801` | Heart-Fluttering! Steamy Hot Spring | Nadja's Chair |
-| `50005802` | Heart-Fluttering! Steamy Hot Spring | Nadja's Chair |
 | `50005901` | Heart-Pounding! Steamy Hot Springs | The Strategist Is Always One Step Ahead |
 | `50005902` | Heart-Pounding! Steamy Hot Springs | The Strategist Is Always One Step Ahead |
 | `50006001` | Mellow Days | Peaceful Days |
