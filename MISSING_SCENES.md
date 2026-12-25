@@ -14,14 +14,14 @@ Currently have **1131 / 1307** valid scenes (**176** missing).
 
 | Scene ID | Episode | Title |
 |---|---|---|
-| `20200101` |  |  |
-| `20200201` |  |  |
-| `20200501` |  |  |
-| `20200601` |  |  |
-| `20200701` |  |  |
-| `20200801` |  |  |
-| `20201001` |  |  |
-| `20201201` |  |  |
+| `20200101` | Event 2020 (stripped on official CDN) | Episode 1 |
+| `20200201` | Event 2020 (stripped on official CDN) | Episode 2 |
+| `20200501` | Event 2020 (stripped on official CDN) | Episode 5 |
+| `20200601` | Event 2020 (stripped on official CDN) | Episode 6 |
+| `20200701` | Event 2020 (stripped on official CDN) | Episode 7 |
+| `20200801` | Event 2020 (stripped on official CDN) | Episode 8 |
+| `20201001` | Event 2020 (stripped on official CDN) | Episode 10 |
+| `20201201` | Event 2020 (stripped on official CDN) | Episode 12 |
 
 ## `40*` — Character Story (56)
 
@@ -45,12 +45,12 @@ Currently have **1131 / 1307** valid scenes (**176** missing).
 | `40005602` | Dorothea: Herald of a New Era | A Momentary Break |
 | `40005701` | Lucie: Close Companion | Lucie's Landing |
 | `40005702` | Lucie: Close Companion | Lucie's Landing |
-| `40005801` |  | Memory Stride |
-| `40005802` |  | Memory Stride |
-| `40005901` |  | Continue Together |
-| `40005902` |  | Continue Together |
-| `40006001` |  | Yakisoba Bread Rhapsody |
-| `40006002` |  | Yakisoba Bread Rhapsody |
+| `40005801` | Julia Barnes [Hedonistic Wild Card] | Memory Stride |
+| `40005802` | Julia Barnes [Hedonistic Wild Card] | Memory Stride |
+| `40005901` | Julia Barnes [Hedonistic Wild Card] | Continue Together |
+| `40005902` | Julia Barnes [Hedonistic Wild Card] | Continue Together |
+| `40006001` | Julia Barnes [Hedonistic Wild Card] | Yakisoba Bread Rhapsody |
+| `40006002` | Julia Barnes [Hedonistic Wild Card] | Yakisoba Bread Rhapsody |
 | `40006101` | Meru: Blue Sky Spinner | Working Together |
 | `40006102` | Meru: Blue Sky Spinner | Working Together |
 | `40006301` | Kotoha: Rebel vs. the World | Clumsy Kindness |
@@ -59,24 +59,24 @@ Currently have **1131 / 1307** valid scenes (**176** missing).
 | `40006602` | Carina: Gyaru Vice Chair | Vice Chair Unmasked? |
 | `40007201` | Harriet Mills [Sharp-Tongued Grand Sage] | Anxious on Stage |
 | `40007202` | Harriet Mills [Sharp-Tongued Grand Sage] | Anxious on Stage |
-| `40007501` |  | Layered with Memories |
-| `40007502` |  | Layered with Memories |
-| `40007601` |  | Lady for a Day |
-| `40007602` |  | Lady for a Day |
-| `40007701` |  | A Picture-Perfect Ending |
-| `40007702` |  | A Picture-Perfect Ending |
+| `40007501` | Anis Bennett [Love-Hungry Tease] | Layered with Memories |
+| `40007502` | Anis Bennett [Love-Hungry Tease] | Layered with Memories |
+| `40007601` | Anis Bennett [Love-Hungry Tease] | Lady for a Day |
+| `40007602` | Anis Bennett [Love-Hungry Tease] | Lady for a Day |
+| `40007701` | Anis Bennett [Love-Hungry Tease] | A Picture-Perfect Ending |
+| `40007702` | Anis Bennett [Love-Hungry Tease] | A Picture-Perfect Ending |
 | `40008501` | Uruu Hase [Summer-Hued Shy Girl] | Even on a Day Full of Mishaps |
 | `40008502` | Uruu Hase [Summer-Hued Shy Girl] | Even on a Day Full of Mishaps |
 | `40009101` | Chiyuru Tsukigase [Inquisitive Lore Flashing in the Sky] | A Glimpse of Tomorrow |
 | `40009102` | Chiyuru Tsukigase [Inquisitive Lore Flashing in the Sky] | A Glimpse of Tomorrow |
 | `40009701` | Kotoha [A New Tomorrow Ahead] | Thank You |
 | `40009702` | Kotoha [A New Tomorrow Ahead] | Thank You |
-| `40009801` |  | This Moment, Just the Three of Us |
-| `40009802` |  | This Moment, Just the Three of Us |
-| `40009901` |  | Payback for the Oblivious Guy |
-| `40009902` |  | Payback for the Oblivious Guy |
-| `40010001` |  | A Quiet Night, Clinking Glasses |
-| `40010002` |  | A Quiet Night, Clinking Glasses |
+| `40009801` | Rosie Hughes [Fantasy Sculptor] | This Moment, Just the Three of Us |
+| `40009802` | Rosie Hughes [Fantasy Sculptor] | This Moment, Just the Three of Us |
+| `40009901` | Rosie Hughes [Fantasy Sculptor] | Payback for the Oblivious Guy |
+| `40009902` | Rosie Hughes [Fantasy Sculptor] | Payback for the Oblivious Guy |
+| `40010001` | Rosie Hughes [Fantasy Sculptor] | A Quiet Night, Clinking Glasses |
+| `40010002` | Rosie Hughes [Fantasy Sculptor] | A Quiet Night, Clinking Glasses |
 | `40014001` | Elena Pastelkova [Refreshed Hard Worker] | A Reward for the Hard Worker |
 | `40014002` | Elena Pastelkova [Refreshed Hard Worker] | A Reward for the Hard Worker |
 | `40014301` | Flute Melville [#Hype Christmas Santa Gyaru] | Unwind Your Heart |
@@ -126,10 +126,10 @@ Currently have **1131 / 1307** valid scenes (**176** missing).
 | `50002202` | The White Lily Flag Blooms by Moonlight | Proof of Grit |
 | `50002301` | The White Lily Flag Blooms by Moonlight | Three Maids' Hospitality? |
 | `50002302` | The White Lily Flag Blooms by Moonlight | Three Maids' Hospitality? |
-| `50002401` |  | Unforgettable |
-| `50002402` |  | Unforgettable |
-| `50002501` |  | Unavoidable Enemies? |
-| `50002502` |  | Unavoidable Enemies? |
+| `50002401` | Memory Card Story (unlinked in master data) | Unforgettable |
+| `50002402` | Memory Card Story (unlinked in master data) | Unforgettable |
+| `50002501` | Memory Card Story (unlinked in master data) | Unavoidable Enemies? |
+| `50002502` | Memory Card Story (unlinked in master data) | Unavoidable Enemies? |
 | `50002601` | Carved Anamnesis | Bumbling Chairwoman |
 | `50002602` | Carved Anamnesis | Bumbling Chairwoman |
 | `50002701` | Carved Anamnesis | Unhappy and Uncertain |
@@ -154,10 +154,10 @@ Currently have **1131 / 1307** valid scenes (**176** missing).
 | `50003602` | Kirarin Layers Festival | If Shared with You |
 | `50003701` | Kirarin☆Layers Fest | Stray Cat with Undies in Its Mouth |
 | `50003702` | Kirarin☆Layers Fest | Stray Cat with Undies in Its Mouth |
-| `50003801` |  | Inter-Academy Mahjong Clash |
-| `50003802` |  | Inter-Academy Mahjong Clash |
-| `50003901` |  | Colors of the Heart |
-| `50003902` |  | Colors of the Heart |
+| `50003801` | Memory Card Story (unlinked in master data) | Inter-Academy Mahjong Clash |
+| `50003802` | Memory Card Story (unlinked in master data) | Inter-Academy Mahjong Clash |
+| `50003901` | Memory Card Story (unlinked in master data) | Colors of the Heart |
+| `50003902` | Memory Card Story (unlinked in master data) | Colors of the Heart |
 | `50004001` | Bouquets and Serenades | A Stranger in a Strange World |
 | `50004002` | Bouquets and Serenades | A Stranger in a Strange World |
 | `50004003` | Bouquets and Divertimento | Etiquette Class: Directly Taught by the Lady |
@@ -185,10 +185,10 @@ Currently have **1131 / 1307** valid scenes (**176** missing).
 | `50005201` | If I Could Walk Beside You | Academy Life Reclaimed |
 | `50005202` | If I Could Walk Beside You | Academy Life Reclaimed |
 | `50005301` | Stars Learning to Shine | Operation: Surprise!? |
-| `50005401` |  | A Mysterious Hue |
-| `50005402` |  | A Mysterious Hue |
-| `50005501` |  | In My Own Way |
-| `50005502` |  | In My Own Way |
+| `50005401` | Memory Card Story (unlinked in master data) | A Mysterious Hue |
+| `50005402` | Memory Card Story (unlinked in master data) | A Mysterious Hue |
+| `50005501` | Memory Card Story (unlinked in master data) | In My Own Way |
+| `50005502` | Memory Card Story (unlinked in master data) | In My Own Way |
 | `50005601` | Mashup Wars!! ~Inter-Campus Ball Tournament~ | Magical Love Power! |
 | `50005602` | Mashup Wars!! ~Inter-Campus Ball Tournament~ | Magical Love Power! |
 | `50005701` | Mashup Wars!! ~Inter-Campus Ball Tournament~ | The Shape of Our Woven Bonds |
