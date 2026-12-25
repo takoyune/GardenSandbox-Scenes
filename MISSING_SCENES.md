@@ -1,13 +1,13 @@
 # Missing Scenes
 
-Currently have **1129 / 1307** valid scenes (**178** missing).
+Currently have **1133 / 1307** valid scenes (**174** missing).
 
 ## Summary by Prefix
 
 | Prefix | Category | Missing |
 |---|---|---:|
 | `20*` | Event Story | 12 |
-| `40*` | Character Story | 54 |
+| `40*` | Character Story | 50 |
 | `50*` | Memory Story | 112 |
 
 ## `20*` — Event Story (12)
@@ -27,7 +27,7 @@ Currently have **1129 / 1307** valid scenes (**178** missing).
 | `20201101` | Event 2020 (stripped on official CDN) | Episode 11 |
 | `20201201` | Event 2020 (stripped on official CDN) | Episode 12 |
 
-## `40*` — Character Story (54)
+## `40*` — Character Story (50)
 
 | Scene ID | Episode | Title |
 |---|---|---|
@@ -35,14 +35,10 @@ Currently have **1129 / 1307** valid scenes (**178** missing).
 | `40000602` | Chiyuru: Maze Enthusiast | Unchanging |
 | `40001201` | Uruu: Timid Girl Seeking Praise | A Girl Who Wants to Be Praised |
 | `40001202` | Uruu: Timid Girl Seeking Praise | A Girl Who Wants to Be Praised |
-| `40001801` | Saya: Secretly Yearning Lady | Facing My True Self |
-| `40001802` | Saya: Secretly Yearning Lady | Facing My True Self |
 | `40002401` | Sienna: Former Diva | What I Really Want |
 | `40002402` | Sienna: Former Diva | What I Really Want |
 | `40003901` | Shinka: Sports Fest Supporter | Who I Am Now |
 | `40003902` | Shinka: Sports Fest Supporter | Me, Now |
-| `40004101` | Evi: Jiangshi Hacker | The Jiangshi Girl Won't Move |
-| `40004102` | Evi: Jiangshi Hacker | Unmoving Jiangshi |
 | `40004701` | Fee: Shy and Steamy | Special Feelings |
 | `40004702` | Fee: Shy and Steamy | Special Feelings |
 | `40005601` | Dorothea: Herald of a New Era | A Momentary Break |
