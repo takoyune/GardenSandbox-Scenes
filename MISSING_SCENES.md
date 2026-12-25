@@ -1,26 +1,30 @@
 # Missing Scenes
 
-Currently have **1131 / 1307** valid scenes (**176** missing).
+Currently have **1127 / 1307** valid scenes (**180** missing).
 
 ## Summary by Prefix
 
 | Prefix | Category | Missing |
 |---|---|---:|
-| `20*` | Event Story | 8 |
+| `20*` | Event Story | 12 |
 | `40*` | Character Story | 56 |
 | `50*` | Memory Story | 112 |
 
-## `20*` — Event Story (8)
+## `20*` — Event Story (12)
 
 | Scene ID | Episode | Title |
 |---|---|---|
 | `20200101` | Event 2020 (stripped on official CDN) | Episode 1 |
 | `20200201` | Event 2020 (stripped on official CDN) | Episode 2 |
+| `20200301` | Event 2020 (stripped on official CDN) | Episode 3 |
+| `20200401` | Event 2020 (stripped on official CDN) | Episode 4 |
 | `20200501` | Event 2020 (stripped on official CDN) | Episode 5 |
 | `20200601` | Event 2020 (stripped on official CDN) | Episode 6 |
 | `20200701` | Event 2020 (stripped on official CDN) | Episode 7 |
 | `20200801` | Event 2020 (stripped on official CDN) | Episode 8 |
+| `20200901` | Event 2020 (stripped on official CDN) | Episode 9 |
 | `20201001` | Event 2020 (stripped on official CDN) | Episode 10 |
+| `20201101` | Event 2020 (stripped on official CDN) | Episode 11 |
 | `20201201` | Event 2020 (stripped on official CDN) | Episode 12 |
 
 ## `40*` — Character Story (56)
