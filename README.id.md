@@ -4,7 +4,7 @@
 
 Repositori komunitas file script episode (`.bin`) untuk **[GardenSandbox](https://github.com/takoyune/GardenSandbox)**.
 
-- **Scene tersedia:** `1,087` file `.bin` di folder `scenes/` (dari total `1,303`)
+- **Scene tersedia:** `1,127` file `.bin` di folder `scenes/` (dari total `1,307`)
 - **Scene yang masih kurang:** Lihat [MISSING_SCENES.md](MISSING_SCENES.md) (`216` scene Memory / Special Memory tersisa)
 
 ## Tempat File Ini Disimpan (Pemain)
