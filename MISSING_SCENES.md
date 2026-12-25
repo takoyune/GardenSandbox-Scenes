@@ -1,13 +1,13 @@
 # Missing Scenes
 
-Currently have **1127 / 1307** valid scenes (**180** missing).
+Currently have **1129 / 1307** valid scenes (**178** missing).
 
 ## Summary by Prefix
 
 | Prefix | Category | Missing |
 |---|---|---:|
 | `20*` | Event Story | 12 |
-| `40*` | Character Story | 56 |
+| `40*` | Character Story | 54 |
 | `50*` | Memory Story | 112 |
 
 ## `20*` — Event Story (12)
@@ -27,7 +27,7 @@ Currently have **1127 / 1307** valid scenes (**180** missing).
 | `20201101` | Event 2020 (stripped on official CDN) | Episode 11 |
 | `20201201` | Event 2020 (stripped on official CDN) | Episode 12 |
 
-## `40*` — Character Story (56)
+## `40*` — Character Story (54)
 
 | Scene ID | Episode | Title |
 |---|---|---|
@@ -47,8 +47,6 @@ Currently have **1127 / 1307** valid scenes (**180** missing).
 | `40004702` | Fee: Shy and Steamy | Special Feelings |
 | `40005601` | Dorothea: Herald of a New Era | A Momentary Break |
 | `40005602` | Dorothea: Herald of a New Era | A Momentary Break |
-| `40005701` | Lucie: Close Companion | Lucie's Landing |
-| `40005702` | Lucie: Close Companion | Lucie's Landing |
 | `40005801` | Julia Barnes [Hedonistic Wild Card] | Memory Stride |
 | `40005802` | Julia Barnes [Hedonistic Wild Card] | Memory Stride |
 | `40005901` | Julia Barnes [Hedonistic Wild Card] | Continue Together |
