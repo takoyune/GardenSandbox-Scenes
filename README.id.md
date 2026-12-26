@@ -46,6 +46,8 @@ Android 11+ membatasi akses ke `Android/data/`, jadi pakai Shizuku bersama ZArch
 6. **Compress folder `Content`** (tekan lama `Content` → `Compress` → simpan sebagai `Content.zip` di folder biasa seperti `Download/`).
 7. **Upload `Content.zip`** ke [folder Google Drive `scenes_to_upload`](https://drive.google.com/drive/folders/1AEh9rRtPsrD0MssdU6uVfRya6K45nFRO). File cache di dalamnya akan dicocokkan dan dikonversi menjadi `{sceneId}.bin` secara otomatis di sisi kami.
 
+> **Trik cepat untuk Android lama (11–12 / beberapa ROM):** Di ZArchiver, sebagian HP bisa me-rename `Android/data` menjadi `data_`, salin atau compress `Content/`, lalu **segera rename `data_` kembali ke `data`**. Di Android 13–16 yang memblokir trik ini, gunakan cara Shizuku di atas.
+
 ### 3. PC — Cache BestHTTP (manual)
 
 Cache resmi di PC menyimpan file hash `content.cache`, bukan `{sceneId}.bin`:

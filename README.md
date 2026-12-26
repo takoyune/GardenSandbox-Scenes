@@ -46,6 +46,8 @@ Android 11+ restricts `Android/data/` unless you pair Shizuku with ZArchiver.
 6. **Compress the `Content` folder** (long-press `Content` → `Compress` → `Compress to Content.zip` in a normal folder like `Download/`).
 7. **Upload `Content.zip`** to the [Google Drive `scenes_to_upload` folder](https://drive.google.com/drive/folders/1AEh9rRtPsrD0MssdU6uVfRya6K45nFRO). Note which filenames you want checked — the hashed cache files are matched and converted into `{sceneId}.bin` automatically on our end.
 
+> **Shortcut for older Android (11–12 / some OEM ROMs):** In ZArchiver, some devices let you rename `Android/data` to `data_`, copy or zip `Content/`, and **immediately rename `data_` back to `data`**. On Android 13–16 where that is blocked, use Shizuku above.
+
 ### 3. PC — BestHTTP cache (manual)
 
 The official PC cache stores hashed `content.cache` files rather than `{sceneId}.bin` filenames:
