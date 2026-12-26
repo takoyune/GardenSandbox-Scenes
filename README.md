@@ -1,30 +1,66 @@
 # GardenSandbox-Scenes
 
-**Language:** **English** | [Bahasa Indonesia](README.id.md)
+English | [Bahasa Indonesia](README.id.md)
 
-Community episode script (`.bin`) repository for **[GardenSandbox](https://github.com/takoyune/GardenSandbox)**.
+Community episode script (`.bin`) archive for [GardenSandbox](https://github.com/takoyune/GardenSandbox).
 
-- **Available scenes:** `1,131` `.bin` files in `scenes/` (of `1,307` total)
-- **Missing scenes:** See [MISSING_SCENES.md](MISSING_SCENES.md) (`216` remaining Memory / Special Memory scenes)
+## Status
 
-## Where These Files Go (Players)
-- **Automatic:** You do **not** need to download this repo manually. `GardenSandbox` downloads missing `{sceneId}.bin` files automatically when you open an episode in-game and saves them into `<GameFolder>\cache\episode_scenes\`.
-- **Manual:** If you download this repo yourself, copy the `.bin` files from `scenes/` into `<GameFolder>\cache\episode_scenes\`.
+| Metric | Count |
+|---|---:|
+| Valid scenes in `scenes/` | 1,133 / 1,307 (86.7%) |
+| Missing scenes ([MISSING_SCENES.md](MISSING_SCENES.md)) | 174 |
+| Event Story (`20*`) missing | 12 |
+| Character Story (`40*`) missing | 50 |
+| Memory Story (`50*`) missing | 112 |
+| Dialogue-less files in `scenes/` | 0 |
 
-## How to Contribute Missing `.bin` Files
+## For Players
 
-### Option 1 (Recommended): `Sync_Account_Scenes.bat`
-1. Make sure you have run `Play_GardenSandbox.bat` at least once (so `cache\device_id.txt` is saved).
-2. Run **`Sync_Account_Scenes.bat`** in your game folder and type **`y`** when asked for permission to read your local EROLABS session token from Windows Registry (used only on your PC — never saved, logged, or uploaded).
-3. It downloads any unlocked `.bin` scenes from your account and automatically copies scenes missing from this repo into **`<GameFolder>\scenes_to_upload\`**.
-4. **Upload your `.bin` files** using either way:
-   - **Easy way (No GitHub PR needed):** Drag & drop the `.bin` files from `scenes_to_upload\` directly into the shared **[Google Drive `scenes_to_upload` folder](https://drive.google.com/drive/folders/1AEh9rRtPsrD0MssdU6uVfRya6K45nFRO)**.
-   - **GitHub Pull Request:** Fork this repository, copy the `.bin` files from `scenes_to_upload\` into `scenes/`, and open a **Pull Request**.
+- **Automatic:** You do not need to download this repository. `GardenSandbox` fetches missing `{sceneId}.bin` files when you open an episode and caches them in `<GameFolder>\cache\episode_scenes\`.
+- **Manual:** Copy files from `scenes/` into `<GameFolder>\cache\episode_scenes\`.
 
-### Option 2: From BestHTTP In-Game Cache
-The official game's BestHTTP folder (`%USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\`) stores hashed `content.cache` files, **not** `.bin` filenames:
-1. Read the episode in the official game, then run `Play_GardenSandbox.bat` once.
-2. `GardenSandbox` converts those cached episodes into **`<GameFolder>\cache\episode_scenes\{sceneId}.bin`**.
-3. Check if any of your `{sceneId}.bin` files are listed in [MISSING_SCENES.md](MISSING_SCENES.md) (`40*` and `50*`), copy them into `scenes/`, and open a **Pull Request**.
+## How to Contribute
 
-> **Safety:** **Never** upload `cache\device_id.txt`, `Cookies\`, `.mlgg_session.json`, `.env`, or `private_save.json` — only `{sceneId}.bin` files!
+Missing scenes are mostly `40*` Character Stories and `50*` Memory Stories. If you have unlocked any of them in the official game, choose the method that matches your device.
+
+### 1. PC — `Sync_Account_Scenes.bat` (recommended)
+
+1. Run `Play_GardenSandbox.bat` once so `cache\device_id.txt` exists.
+2. Run `Sync_Account_Scenes.bat` in your game folder.
+3. Type `y` when asked to read your local EROLABS session token from Windows Registry (read locally only; never saved, logged, or uploaded).
+4. Upload the `.bin` files copied into `<GameFolder>\scenes_to_upload\`.
+
+### 2. Android — Shizuku + ZArchiver (no root)
+
+Android 11+ restricts `Android/data/` unless you pair Shizuku with ZArchiver.
+
+1. **Install Shizuku and ZArchiver** from the Play Store.
+2. **Start Shizuku** via Wireless Debugging — follow this [Shizuku setup tutorial (YouTube)](https://www.youtube.com/watch?v=-70jGJSMy7U).
+3. **Grant ZArchiver access to Shizuku:** open ZArchiver → `Settings` → `ROOT` → `Type of root access` → choose **`Shizuku`**.
+4. **Open the game cache folder:**
+   ```
+   Android/data/com.erolabs.kms.muvluvgg/files/com.Tivadar.Best.HTTP.v3/LocalCache/Content/
+   ```
+5. **Read any missing episodes** in the official Android game first so their cache files are written to that folder.
+6. **Compress the `Content` folder** (long-press `Content` → `Compress` → `Compress to Content.zip` in a normal folder like `Download/`).
+7. **Upload `Content.zip`** to the [Google Drive `scenes_to_upload` folder](https://drive.google.com/drive/folders/1AEh9rRtPsrD0MssdU6uVfRya6K45nFRO). Note which filenames you want checked — the hashed cache files are matched and converted into `{sceneId}.bin` automatically on our end.
+
+### 3. PC — BestHTTP cache (manual)
+
+The official PC cache stores hashed `content.cache` files rather than `{sceneId}.bin` filenames:
+
+`%USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\`
+
+1. Read the episode in the official game.
+2. Run `Play_GardenSandbox.bat` once so `GardenSandbox` converts cached entries into `<GameFolder>\cache\episode_scenes\{sceneId}.bin`.
+3. Check which files appear in [MISSING_SCENES.md](MISSING_SCENES.md) and upload them.
+
+## Where to Upload
+
+| Method | Best for | Steps |
+|---|---|---|
+| [Google Drive `scenes_to_upload`](https://drive.google.com/drive/folders/1AEh9rRtPsrD0MssdU6uVfRya6K45nFRO) | Anyone (no GitHub account needed) | Drag and drop `.bin` files or Android `Content.zip` |
+| GitHub Pull Request | Contributors with Git | Fork this repo, place valid `{sceneId}.bin` files in `scenes/`, open a PR |
+
+> **Safety:** Never upload `cache\device_id.txt`, `Cookies\`, `.mlgg_session.json`, `.env`, or `private_save.json`. Upload only `{sceneId}.bin` files or the Android BestHTTP `Content/` cache.
