@@ -11,7 +11,7 @@ Community episode script (`.bin`) archive for [GardenSandbox](https://github.com
 | Valid scenes in `scenes/` | 1,141 / 1,307 (87.3%) |
 | Missing scenes ([MISSING_SCENES.md](MISSING_SCENES.md)) | 166 |
 | Event Story (`20*`) missing | 12 |
-| Character Story (`40*`) missing | 50 |
+| Character Story (`40*`) missing | 42 |
 | Memory Story (`50*`) missing | 112 |
 | Dialogue-less files in `scenes/` | 0 |
 
@@ -19,6 +19,8 @@ Community episode script (`.bin`) archive for [GardenSandbox](https://github.com
 
 - **Automatic:** You do not need to download this repository. `GardenSandbox` fetches missing `{sceneId}.bin` files when you open an episode and caches them in `<GameFolder>\cache\episode_scenes\`.
 - **Manual:** Copy files from `scenes/` into `<GameFolder>\cache\episode_scenes\`.
+
+> **Fix note (Part 2 Ch. 1 Sec. 3 — `10350101`–`10351801`):** Older copies of these 18 files held a 15-line placeholder scene (`30010101`). If you already played or cached them, delete `<GameFolder>\cache\episode_scenes\1035*.bin` so `GardenSandbox` re-downloads the real scripts.
 
 ## How to Contribute
 

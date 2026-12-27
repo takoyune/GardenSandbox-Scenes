@@ -8,10 +8,10 @@ Arsip komunitas file script episode (`.bin`) untuk [GardenSandbox](https://githu
 
 | Metrik | Jumlah |
 |---|---:|
-| Scene valid di `scenes/` | 1.141 / 1.307 (86,7%) |
+| Scene valid di `scenes/` | 1.141 / 1.307 (87,3%) |
 | Scene kurang ([MISSING_SCENES.md](MISSING_SCENES.md)) | 166 |
 | Event Story (`20*`) kurang | 12 |
-| Character Story (`40*`) kurang | 50 |
+| Character Story (`40*`) kurang | 42 |
 | Memory Story (`50*`) kurang | 112 |
 | File tanpa dialog di `scenes/` | 0 |
 
@@ -19,6 +19,8 @@ Arsip komunitas file script episode (`.bin`) untuk [GardenSandbox](https://githu
 
 - **Otomatis:** Kamu tidak perlu mengunduh repo ini. `GardenSandbox` mengunduh `{sceneId}.bin` yang kurang saat episode dibuka dan menyimpannya ke `<GameFolder>\cache\episode_scenes\`.
 - **Manual:** Salin file dari `scenes/` ke `<GameFolder>\cache\episode_scenes\`.
+
+> **Catatan perbaikan (Part 2 Ch. 1 Sec. 3 — `10350101`–`10351801`):** Versi lama dari 18 file ini sempat berisi scene placeholder 15 baris (`30010101`). Jika sudah terlanjur ter-cache di PC-mu, hapus `<GameFolder>\cache\episode_scenes\1035*.bin` agar `GardenSandbox` mengunduh ulang file aslinya.
 
 ## Cara Berkontribusi
 
