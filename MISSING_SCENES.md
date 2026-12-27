@@ -1,13 +1,13 @@
 # Missing Scenes
 
-Currently have **1133 / 1307** valid scenes (**174** missing).
+Currently have **1141 / 1307** valid scenes (**166** missing).
 
 ## Summary by Prefix
 
 | Prefix | Category | Missing |
 |---|---|---:|
 | `20*` | Event Story | 12 |
-| `40*` | Character Story | 50 |
+| `40*` | Character Story | 42 |
 | `50*` | Memory Story | 112 |
 
 ## `20*` — Event Story (12)
@@ -27,20 +27,14 @@ Currently have **1133 / 1307** valid scenes (**174** missing).
 | `20201101` | Event 2020 (stripped on official CDN) | Episode 11 |
 | `20201201` | Event 2020 (stripped on official CDN) | Episode 12 |
 
-## `40*` — Character Story (50)
+## `40*` — Character Story (42)
 
 | Scene ID | Episode | Title |
 |---|---|---|
 | `40000601` | Chiyuru: Maze Enthusiast | Unchanging |
 | `40000602` | Chiyuru: Maze Enthusiast | Unchanging |
-| `40001201` | Uruu: Timid Girl Seeking Praise | A Girl Who Wants to Be Praised |
-| `40001202` | Uruu: Timid Girl Seeking Praise | A Girl Who Wants to Be Praised |
 | `40002401` | Sienna: Former Diva | What I Really Want |
 | `40002402` | Sienna: Former Diva | What I Really Want |
-| `40003901` | Shinka: Sports Fest Supporter | Who I Am Now |
-| `40003902` | Shinka: Sports Fest Supporter | Me, Now |
-| `40004701` | Fee: Shy and Steamy | Special Feelings |
-| `40004702` | Fee: Shy and Steamy | Special Feelings |
 | `40005601` | Dorothea: Herald of a New Era | A Momentary Break |
 | `40005602` | Dorothea: Herald of a New Era | A Momentary Break |
 | `40005801` | Julia Barnes [Hedonistic Wild Card] | Memory Stride |
@@ -53,8 +47,6 @@ Currently have **1133 / 1307** valid scenes (**174** missing).
 | `40006102` | Meru: Blue Sky Spinner | Working Together |
 | `40006301` | Kotoha: Rebel vs. the World | Clumsy Kindness |
 | `40006302` | Kotoha: Rebel vs. the World | Clumsy Kindness |
-| `40006601` | Carina: Gyaru Vice Chair | Vice Chair Unmasked? |
-| `40006602` | Carina: Gyaru Vice Chair | Vice Chair Unmasked? |
 | `40007201` | Harriet Mills [Sharp-Tongued Grand Sage] | Anxious on Stage |
 | `40007202` | Harriet Mills [Sharp-Tongued Grand Sage] | Anxious on Stage |
 | `40007501` | Anis Bennett [Love-Hungry Tease] | Layered with Memories |

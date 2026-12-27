@@ -8,8 +8,8 @@ Arsip komunitas file script episode (`.bin`) untuk [GardenSandbox](https://githu
 
 | Metrik | Jumlah |
 |---|---:|
-| Scene valid di `scenes/` | 1.133 / 1.307 (86,7%) |
-| Scene kurang ([MISSING_SCENES.md](MISSING_SCENES.md)) | 174 |
+| Scene valid di `scenes/` | 1.141 / 1.307 (86,7%) |
+| Scene kurang ([MISSING_SCENES.md](MISSING_SCENES.md)) | 166 |
 | Event Story (`20*`) kurang | 12 |
 | Character Story (`40*`) kurang | 50 |
 | Memory Story (`50*`) kurang | 112 |
