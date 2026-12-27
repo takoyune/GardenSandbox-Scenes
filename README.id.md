@@ -20,7 +20,7 @@ Arsip komunitas file script episode (`.bin`) untuk [GardenSandbox](https://githu
 - **Otomatis:** Kamu tidak perlu mengunduh repo ini. `GardenSandbox` mengunduh `{sceneId}.bin` yang kurang saat episode dibuka dan menyimpannya ke `<GameFolder>\cache\episode_scenes\`.
 - **Manual:** Salin file dari `scenes/` ke `<GameFolder>\cache\episode_scenes\`.
 
-> **Catatan perbaikan (Part 2 Ch. 1 Sec. 3 — `10350101`–`10351801`):** Versi lama dari 18 file ini sempat berisi scene placeholder 15 baris (`30010101`). Jika sudah terlanjur ter-cache di PC-mu, hapus `<GameFolder>\cache\episode_scenes\1035*.bin` agar `GardenSandbox` mengunduh ulang file aslinya.
+> **Catatan perbaikan (Part 2 Ch. 1 Sec. 3 — `10350101`–`10351801`):** Versi lama dari 18 file ini sempat berisi scene placeholder 15 baris (`30010101`). Cukup update ke **`GardenSandbox v1.2.1+`** (`Update_GardenSandbox.bat`) — file `.bin` lama di cache akan otomatis diverifikasi dan diganti saat startup melalui `scenes_sha256.txt`.
 
 ## Cara Berkontribusi
 

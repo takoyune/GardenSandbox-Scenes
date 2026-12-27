@@ -20,7 +20,7 @@ Community episode script (`.bin`) archive for [GardenSandbox](https://github.com
 - **Automatic:** You do not need to download this repository. `GardenSandbox` fetches missing `{sceneId}.bin` files when you open an episode and caches them in `<GameFolder>\cache\episode_scenes\`.
 - **Manual:** Copy files from `scenes/` into `<GameFolder>\cache\episode_scenes\`.
 
-> **Fix note (Part 2 Ch. 1 Sec. 3 — `10350101`–`10351801`):** Older copies of these 18 files held a 15-line placeholder scene (`30010101`). If you already played or cached them, delete `<GameFolder>\cache\episode_scenes\1035*.bin` so `GardenSandbox` re-downloads the real scripts.
+> **Fix note (Part 2 Ch. 1 Sec. 3 — `10350101`–`10351801`):** Older copies of these 18 files held a 15-line placeholder scene (`30010101`). Update to **`GardenSandbox v1.2.1+`** (`Update_GardenSandbox.bat`) — it automatically verifies and replaces outdated cached `.bin` files against `scenes_sha256.txt` on startup.
 
 ## How to Contribute
 
