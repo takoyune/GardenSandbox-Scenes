@@ -1,13 +1,13 @@
 # Missing Scenes
 
-Currently have **1191 / 1331** valid scenes (**140** missing, updated for Dec 29 EN `1.0.82` `master_data.bin`).
+Currently have **1193 / 1331** valid scenes (**138** missing, updated for Dec 29 EN `1.0.82` `master_data.bin`).
 
 ## Summary by Prefix
 
 | Prefix | Category | Missing |
 |---|---|---:|
 | `20*` | Event Story | 20 |
-| `40*` | Character Story | 30 |
+| `40*` | Character Story | 28 |
 | `50*` | Memory Story | 82 |
 | `61*` | Character Affection / Date | 8 |
 
@@ -36,7 +36,7 @@ Currently have **1191 / 1331** valid scenes (**140** missing, updated for Dec 29
 | `20240701` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 7 |
 | `20240801` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 8 |
 
-## `40*` — Character Story (30)
+## `40*` — Character Story (28)
 
 | Scene ID | Episode | Title |
 |---|---|---|
@@ -56,8 +56,6 @@ Currently have **1191 / 1331** valid scenes (**140** missing, updated for Dec 29
 | `40007602` | Anis Bennett [Love-Hungry Tease] | Lady for a Day |
 | `40007701` | Anis Bennett [Love-Hungry Tease] | A Picture-Perfect Ending |
 | `40007702` | Anis Bennett [Love-Hungry Tease] | A Picture-Perfect Ending |
-| `40008501` | Uruu Hase [Summer-Hued Shy Girl] | Even on a Day Full of Mishaps |
-| `40008502` | Uruu Hase [Summer-Hued Shy Girl] | Even on a Day Full of Mishaps |
 | `40009101` | Chiyuru Tsukigase [Inquisitive Lore Flashing in the Sky] | A Glimpse of Tomorrow |
 | `40009102` | Chiyuru Tsukigase [Inquisitive Lore Flashing in the Sky] | A Glimpse of Tomorrow |
 | `40009801` | Rosie Hughes [Fantasy Sculptor] | This Moment, Just the Three of Us |

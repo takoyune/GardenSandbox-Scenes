@@ -8,12 +8,12 @@ Community episode script (`.bin`) archive for [GardenSandbox](https://github.com
 
 | Metric | Count |
 |---|---:|
-| Valid scenes in `scenes/` | 1,191 / 1,331 (89.5%) |
+| Valid scenes in `scenes/` | 1,193 / 1,331 (89.6%) |
 | Raw JP archive in `scenes-jp/` | 29 (SHA-256: `scenes_jp_sha256.txt`) |
 | Fan-translated from JP in `scenes/` ([TRANSLATED_SCENES.md](TRANSLATED_SCENES.md)) | 4 |
-| Missing scenes ([MISSING_SCENES.md](MISSING_SCENES.md)) | 140 |
+| Missing scenes ([MISSING_SCENES.md](MISSING_SCENES.md)) | 138 |
 | Event Story (`20*`) missing | 20 |
-| Character Story (`40*`) missing | 30 |
+| Character Story (`40*`) missing | 28 |
 | Memory Story (`50*`) missing | 82 |
 | Character Affection / Date (`61*`) missing | 8 |
 | Dialogue-less files in `scenes/` | 0 |
@@ -49,7 +49,7 @@ Android 11+ restricts `Android/data/` unless you pair Shizuku with ZArchiver.
    ```
 5. **Read any missing episodes** in the official Android game first so their cache files are written to that folder.
 6. **Compress the `Content` folder** (long-press `Content` → `Compress` → `Compress to Content.zip` in a normal folder like `Download/`).
-7. **Upload `Content.zip`** to the [Google Drive `scenes_to_upload` folder](https://drive.google.com/drive/folders/1AEh9rRtPsrD0MssdU6uVfRya6K45nFRO). Note which filenames you want checked — the hashed cache files are matched and converted into `{sceneId}.bin` automatically on our end.
+7. **Upload `Content.zip`** to the [Google Drive `scenes_to_upload` folder](https://drive.google.com/drive/folders/1qGgQljhiILd7FtuLAcAHFyiS4dV-lB4G?usp=sharing). Note which filenames you want checked — the hashed cache files are matched and converted into `{sceneId}.bin` automatically on our end.
 
 > **Shortcut for older Android (11–12 / some OEM ROMs):** In ZArchiver, some devices let you rename `Android/data` to `data_`, copy or zip `Content/`, and **immediately rename `data_` back to `data`**. On Android 13–16 where that is blocked, use Shizuku above.
 
@@ -67,7 +67,7 @@ The official PC cache stores hashed `content.cache` files rather than `{sceneId}
 
 | Method | Best for | Steps |
 |---|---|---|
-| [Google Drive `scenes_to_upload`](https://drive.google.com/drive/folders/1AEh9rRtPsrD0MssdU6uVfRya6K45nFRO) | Anyone (no GitHub account needed) | Drag and drop `.bin` files or Android `Content.zip` |
+| [Google Drive `scenes_to_upload`](https://drive.google.com/drive/folders/1qGgQljhiILd7FtuLAcAHFyiS4dV-lB4G?usp=sharing) | Anyone (no GitHub account needed) | Drag and drop `.bin` files or Android `Content.zip` |
 | GitHub Pull Request | Contributors with Git | Fork this repo, place valid `{sceneId}.bin` files in `scenes/`, open a PR |
 
 > **Safety:** Never upload `cache\device_id.txt`, `Cookies\`, `.mlgg_session.json`, `.env`, or `private_save.json`. Upload only `{sceneId}.bin` files or the Android BestHTTP `Content/` cache.

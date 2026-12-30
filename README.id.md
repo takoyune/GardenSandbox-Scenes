@@ -8,12 +8,12 @@ Arsip komunitas file script episode (`.bin`) untuk [GardenSandbox](https://githu
 
 | Metrik | Jumlah |
 |---|---:|
-| Scene valid di `scenes/` | 1.191 / 1.331 (89,5%) |
+| Scene valid di `scenes/` | 1.193 / 1.331 (89,6%) |
 | Arsip JP mentah di `scenes-jp/` | 29 (SHA-256: `scenes_jp_sha256.txt`) |
 | Terjemahan fan dari JP di `scenes/` ([TRANSLATED_SCENES.md](TRANSLATED_SCENES.md)) | 4 |
-| Scene kurang ([MISSING_SCENES.md](MISSING_SCENES.md)) | 140 |
+| Scene kurang ([MISSING_SCENES.md](MISSING_SCENES.md)) | 138 |
 | Event Story (`20*`) kurang | 20 |
-| Character Story (`40*`) kurang | 30 |
+| Character Story (`40*`) kurang | 28 |
 | Memory Story (`50*`) kurang | 82 |
 | Character Affection / Date (`61*`) kurang | 8 |
 | File tanpa dialog di `scenes/` | 0 |
@@ -49,7 +49,7 @@ Android 11+ membatasi akses ke `Android/data/`, jadi pakai Shizuku bersama ZArch
    ```
 5. **Baca episode yang belum ada** di game Android resmi terlebih dahulu agar file cache tersimpan di folder tersebut.
 6. **Compress folder `Content`** (tekan lama `Content` → `Compress` → simpan sebagai `Content.zip` di folder biasa seperti `Download/`).
-7. **Upload `Content.zip`** ke [folder Google Drive `scenes_to_upload`](https://drive.google.com/drive/folders/1AEh9rRtPsrD0MssdU6uVfRya6K45nFRO). File cache di dalamnya akan dicocokkan dan dikonversi menjadi `{sceneId}.bin` secara otomatis di sisi kami.
+7. **Upload `Content.zip`** ke [folder Google Drive `scenes_to_upload`](https://drive.google.com/drive/folders/1qGgQljhiILd7FtuLAcAHFyiS4dV-lB4G?usp=sharing). File cache di dalamnya akan dicocokkan dan dikonversi menjadi `{sceneId}.bin` secara otomatis di sisi kami.
 
 > **Trik cepat untuk Android lama (11–12 / beberapa ROM):** Di ZArchiver, sebagian HP bisa me-rename `Android/data` menjadi `data_`, salin atau compress `Content/`, lalu **segera rename `data_` kembali ke `data`**. Di Android 13–16 yang memblokir trik ini, gunakan cara Shizuku di atas.
 
@@ -67,7 +67,7 @@ Cache resmi di PC menyimpan file hash `content.cache`, bukan `{sceneId}.bin`:
 
 | Cara | Cocok untuk | Langkah |
 |---|---|---|
-| [Google Drive `scenes_to_upload`](https://drive.google.com/drive/folders/1AEh9rRtPsrD0MssdU6uVfRya6K45nFRO) | Semua orang (tanpa akun GitHub) | Drag & drop file `.bin` atau `Content.zip` Android |
+| [Google Drive `scenes_to_upload`](https://drive.google.com/drive/folders/1qGgQljhiILd7FtuLAcAHFyiS4dV-lB4G?usp=sharing) | Semua orang (tanpa akun GitHub) | Drag & drop file `.bin` atau `Content.zip` Android |
 | GitHub Pull Request | Kontributor Git | Fork repo ini, taruh file `{sceneId}.bin` valid di `scenes/`, lalu buat PR |
 
 > **Keamanan:** Jangan pernah upload `cache\device_id.txt`, `Cookies\`, `.mlgg_session.json`, `.env`, atau `private_save.json`. Upload hanya file `{sceneId}.bin` atau folder cache BestHTTP `Content/` Android.
