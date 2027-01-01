@@ -8,14 +8,14 @@ Arsip komunitas file script episode (`.bin`) untuk [GardenSandbox](https://githu
 
 | Metrik | Jumlah |
 |---|---:|
-| Scene valid di `scenes/` | 1.193 / 1.331 (89,6%) |
+| Scene valid di `scenes/` | 1.204 / 1.331 (90,5%) |
 | Arsip JP mentah di `scenes-jp/` | 29 (SHA-256: `scenes_jp_sha256.txt`) |
 | Terjemahan fan dari JP di `scenes/` ([TRANSLATED_SCENES.md](TRANSLATED_SCENES.md)) | 4 |
-| Scene kurang ([MISSING_SCENES.md](MISSING_SCENES.md)) | 138 |
-| Event Story (`20*`) kurang | 20 |
-| Character Story (`40*`) kurang | 28 |
-| Memory Story (`50*`) kurang | 82 |
-| Character Affection / Date (`61*`) kurang | 8 |
+| Scene kurang ([MISSING_SCENES.md](MISSING_SCENES.md)) | 127 |
+| Event Story (`20*`) kurang | 14 |
+| Character Story (`40*`) kurang | 26 |
+| Memory Story (`50*`) kurang | 80 |
+| Character Affection / Date (`61*`) kurang | 7 |
 | File tanpa dialog di `scenes/` | 0 |
 
 ## Untuk Pemain
