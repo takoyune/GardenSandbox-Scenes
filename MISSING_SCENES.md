@@ -1,17 +1,17 @@
 # Missing Scenes
 
-Currently have **1204 / 1331** valid scenes (**127** missing, updated for Jan 1 GDrive sync & Dec 29 EN `1.0.82` `master_data.bin`).
+Currently have **1211 / 1331** valid scenes (**120** missing, updated for Jan 1 GDrive sync & Dec 29 EN `1.0.82` `master_data.bin`).
 
 ## Summary by Prefix
 
 | Prefix | Category | Missing |
 |---|---|---:|
-| `20*` | Event Story | 14 |
+| `20*` | Event Story | 12 |
 | `40*` | Character Story | 26 |
-| `50*` | Memory Story | 80 |
-| `61*` | Character Affection / Date | 7 |
+| `50*` | Memory Story | 76 |
+| `61*` | Character Affection / Date | 6 |
 
-## `20*` — Event Story (14)
+## `20*` — Event Story (12)
 
 | Scene ID | Episode | Title |
 |---|---|---|
@@ -23,8 +23,6 @@ Currently have **1204 / 1331** valid scenes (**127** missing, updated for Jan 1 
 | `20200801` | Event 2020 (stripped on official CDN) | Episode 8 |
 | `20201001` | Event 2020 (stripped on official CDN) | Episode 10 |
 | `20201201` | Event 2020 (stripped on official CDN) | Episode 12 |
-| `20240301` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 3 |
-| `20240401` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 4 |
 | `20240501` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 5 |
 | `20240601` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 6 |
 | `20240701` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 7 |
@@ -61,7 +59,7 @@ Currently have **1204 / 1331** valid scenes (**127** missing, updated for Jan 1 
 | `40014601` | Claudia Wagner [Bridge of Harmony Across the New Year] (no `Mtag 8` row yet) | Episode 1 |
 | `40014602` | Claudia Wagner [Bridge of Harmony Across the New Year] (no `Mtag 8` row yet) | Episode 2 |
 
-## `50*` — Memory Story (80)
+## `50*` — Memory Story (76)
 
 | Scene ID | Episode | Title |
 |---|---|---|
@@ -82,8 +80,6 @@ Currently have **1204 / 1331** valid scenes (**127** missing, updated for Jan 1 
 | `50001602` | Show in the Snow | The Eve of the Shy Reindeer |
 | `50001701` | Chaos Paradigm | Chaotic Past |
 | `50001702` | Chaos Paradigm | Chaotic Past |
-| `50001901` | New Year's Dream Soleil | New Year's at the Momozonos' |
-| `50001902` | New Year's Dream Soleil | New Year's at the Momozonos' |
 | `50002101` | Whiteout Escape | The Tent Incident: Too Close for Comfort! |
 | `50002102` | Whiteout Escape | The Tent Incident: Too Close for Comfort! |
 | `50002201` | The White Lily Flag Blooms by Moonlight | Proof of Grit |
@@ -141,17 +137,14 @@ Currently have **1204 / 1331** valid scenes (**127** missing, updated for Jan 1 
 | `50006001` | Mellow Days | Peaceful Days |
 | `50006201` | First Contact | Don't Burn Me |
 | `50006202` | First Contact | Don't Burn Me |
-| `50006501` | Drunk on Growing Desires | By Your Side, Just as I Am |
-| `50006502` | Drunk on Growing Desires | By Your Side, Just as I Am |
 | `50006601` | Drunk on Growing Desires | Leave This Heinous Villain to Me! |
 | `50006602` | Drunk on Growing Desires | Leave This Heinous Villain to Me! |
 
-## `61*` — Character Affection / Date (7)
+## `61*` — Character Affection / Date (6)
 
 | Scene ID | Episode | Title |
 |---|---|---|
 | `61084002` | Dorothea Kirkland "Lady of New Year's Festivities" | Kimono Fair |
-| `61084003` | Dorothea Kirkland "Lady of New Year's Festivities" | Reminds Me of Someone |
 | `61084004` | Dorothea Kirkland "Lady of New Year's Festivities" | Observing Training |
 | `61085001` | Claudia Wagner "Bridge of Harmony Across the New Year" | Learning About Amatsu Culture |
 | `61085002` | Claudia Wagner "Bridge of Harmony Across the New Year" | Amatsu Kimono Fair |
